@@ -23,3 +23,6 @@ print(a[-1:-3:-1])
 m = [40,50,60]
 a[2:5] = m
 print(a)
+
+#deque does not support slicing
+
