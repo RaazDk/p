@@ -17,3 +17,9 @@ print(i)
 print(a[-1:-4:-1])
 #just indexes, just indexes not work for reverse split
 print(a[-1:-3:-1])
+
+
+#assign
+m = [40,50,60]
+a[2:5] = m
+print(a)
