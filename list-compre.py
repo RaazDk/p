@@ -9,3 +9,8 @@ print(es)
 
 r = [e**2 for e in even]
 print(r)
+
+## oldway with filter functiomn
+
+es1 = list(map(lambda e:e**2,filter(lambda e: e>4 and e<10,even)))
+print(es1)
